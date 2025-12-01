@@ -1,0 +1,3 @@
+A simple test of [three.js](http://threejs.org/). An animated cube is rendered, and shaded accordingly to a red [ambient light](http://threejs.org/docs/#Reference/Lights/AmbientLight) and a white [point light](http://threejs.org/docs/#Reference/Lights/PointLight).
+
+This example is based on [the official Three.js tutorial](http://threejs.org/docs/index.html#Manual/Introduction/Creating_a_scene) and on [a point light example](http://threejs.org/examples/#webgl_lights_pointlights). 
